@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/bench/">
+    <Project Path="bench/Ledgerline.Benchmarks/Ledgerline.Benchmarks.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/Ledgerline.Samples/Ledgerline.Samples.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Ledgerline.Api/Ledgerline.Api.csproj" />
+    <Project Path="src/Ledgerline.Core/Ledgerline.Core.csproj" />
+    <Project Path="src/Ledgerline.Generators/Ledgerline.Generators.csproj" />
+    <Project Path="src/Ledgerline.Postgres/Ledgerline.Postgres.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Ledgerline.Tests/Ledgerline.Tests.csproj" />
+  </Folder>
+</Solution>
