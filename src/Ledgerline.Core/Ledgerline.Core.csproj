@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Ledgerline</RootNamespace>
+    <AssemblyName>Ledgerline.Core</AssemblyName>
+    <Description>Durable workflows for business process automation: journal replay, durable timers and signals, a transactional outbox and an impact ledger.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Ledgerline.Tests" />
+    <InternalsVisibleTo Include="Ledgerline.Benchmarks" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
+  </ItemGroup>
+</Project>
